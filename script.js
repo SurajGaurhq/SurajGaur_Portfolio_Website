@@ -1,0 +1,16 @@
+const menuToggle=document.getElementById('menuToggle');
+const navLinks=document.getElementById('navLinks');
+menuToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.setAttribute('aria-label',open?'Close navigation':'Open navigation')});
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuToggle.setAttribute('aria-expanded','false')}));
+const themeToggle=document.getElementById('themeToggle');
+if(localStorage.getItem('sg-theme')==='light')document.body.classList.add('light');
+themeToggle.textContent=document.body.classList.contains('light')?'☾':'☼';
+themeToggle.addEventListener('click',()=>{document.body.classList.toggle('light');const light=document.body.classList.contains('light');localStorage.setItem('sg-theme',light?'light':'dark');themeToggle.textContent=light?'☾':'☼'});
+const roles=['stores & software','data & decisions','ERP & automation','real-world workflows'];let roleIndex=0;
+const roleText=document.getElementById('roleText');
+setInterval(()=>{roleIndex=(roleIndex+1)%roles.length;roleText.animate([{opacity:1},{opacity:0,transform:'translateY(5px)'},{opacity:1,transform:'translateY(0)'}],{duration:500});roleText.textContent=roles[roleIndex]},2600);
+document.getElementById('year').textContent=new Date().getFullYear();
+const progress=document.getElementById('progress');
+window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?window.scrollY/max*100:0)+'%'},{passive:true});
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.section-heading,.about-grid,.skill-card,.project-card,.timeline-item,.education-card,.highlight-strip').forEach(el=>{el.classList.add('reveal');observer.observe(el)});

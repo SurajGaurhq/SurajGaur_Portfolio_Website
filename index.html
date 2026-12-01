@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Suraj Kumar Gaur — portfolio showcasing software projects, Python, SQL, ERP operations and professional experience.">
+  <title>Suraj Kumar Gaur | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Suraj Gaur home"><span class="brand-mark">SG</span><span>Suraj Gaur<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a>
+        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">☼</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</div>
+        <p class="hero-kicker">HELLO, I'M</p>
+        <h1>Suraj Kumar<br><span>Gaur.</span></h1>
+        <h2 class="role-line">I connect <span id="roleText">stores & software</span><span class="cursor">|</span></h2>
+        <p class="hero-intro">Computer Science Engineer building practical tools around Python, SQL, inventory workflows and ERP operations. I turn real operational challenges into clear, useful software.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="btn btn-secondary" href="assets/Suraj_Kumar_Gaur_Resume.pdf" download>Download résumé <span>↓</span></a>
+        </div>
+        <div class="hero-meta"><span>📍 Dharuhera, Haryana, India</span><a href="mailto:suraj.gaur.hq@gmail.com">✉ suraj.gaur.hq@gmail.com</a></div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract portfolio graphic">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-card">
+          <div class="card-top"><span class="window-dots">● ● ●</span><span>PROFILE.SYS</span></div>
+          <div class="code-line"><span class="code-muted">01</span> <span class="code-purple">class</span> <span class="code-blue">Engineer</span>:</div>
+          <div class="code-line indent"><span class="code-muted">02</span> <span class="code-purple">def</span> <span class="code-yellow">build</span>(self):</div>
+          <div class="code-line indent2"><span class="code-muted">03</span> <span class="code-purple">return</span> [</div>
+          <div class="code-line indent3"><span class="code-green">"Useful tools"</span>,</div>
+          <div class="code-line indent3"><span class="code-green">"Reliable data"</span>,</div>
+          <div class="code-line indent3"><span class="code-green">"Better workflows"</span></div>
+          <div class="code-line indent2"><span class="code-muted">07</span> ]</div>
+          <div class="terminal-line"><span>suraj@portfolio</span>:~$ <b>_</b></div>
+        </div>
+        <div class="float-chip chip-python">⌘ Python</div><div class="float-chip chip-sql">▤ SQL</div><div class="float-chip chip-erp">▣ ERP</div>
+        <div class="hero-glow"></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / A LITTLE ABOUT ME</p><h2>From the shop floor<br>to <span class="accent">the code editor.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-text"><p class="lead">I enjoy understanding how real-world systems work — and making them work better.</p><p>My experience spans engineering stores, logistics and Microsoft Navision ERP operations. Alongside that work, I build practical Python and SQL-based tools for material tracking, stock reconciliation and management reporting.</p><p>I value clear workflows, reliable data, careful verification and software that solves a genuine problem.</p><a class="text-link" href="#contact">More about working together <span>↗</span></a></div>
+        <div class="stats-grid">
+          <div class="stat-card"><strong>03</strong><span>Practical software projects</span></div>
+          <div class="stat-card"><strong>05+</strong><span>Work & learning experiences</span></div>
+          <div class="stat-card"><strong>2023</strong><span>B.Tech CSE graduate</span></div>
+          <div class="stat-card"><strong>ERP</strong><span>Stores & logistics operations</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">02 / WHAT I WORK WITH</p><h2>Tools & <span class="accent">skills.</span></h2><p class="section-subtitle">A practical mix of development, data handling and enterprise operations.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">Py</div><h3>Python & SQLite</h3><p>Scripts, structured data handling, workflow tracking and basic SQL queries.</p><div class="skill-tags"><span>Python</span><span>SQLite</span><span>pandas</span></div></article>
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Web fundamentals</h3><p>Clean, structured web pages and straightforward user interfaces.</p><div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+          <article class="skill-card"><div class="skill-icon">▦</div><h3>ERP & store operations</h3><p>Navision workflows for GRN/MRN, SRN, transfer orders, NRGP and PO checks.</p><div class="skill-tags"><span>Navision</span><span>GRN / SRN</span><span>PO</span></div></article>
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3>Developer workflow</h3><p>Version management, code editing, debugging and selective AI-assisted development with manual review.</p><div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects with a <span class="accent">purpose.</span></h2><p class="section-subtitle">Tools shaped around practical store, inventory and material-transition challenges.</p></div>
+      <div class="projects-list">
+        <article class="project-card project-featured">
+          <div class="project-visual visual-transition"><div class="visual-label">WORKFLOW / 01</div><div class="flow-box">OLD CODE</div><div class="flow-arrow">→</div><div class="flow-box flow-highlight">NEW CODE</div><div class="flow-status"><i></i> ERP UPDATED</div></div>
+          <div class="project-content"><div class="project-meta"><span>OCT 2026 — NOV 2026</span><span>~17 DAYS</span></div><h3>PO & Material Code<br>Transition Tracker</h3><p>A CIPL-to-CIL material-code migration tool with search, filtering and PO verification tracking across Pending, Verified, Mismatch and ERP Updated states.</p><ul><li>User and timestamp audit logs for status updates</li><li>CSV / Excel export for traceable reporting</li><li>Designed to replace error-prone manual spreadsheets</li></ul><div class="project-tags"><span>Python / Java</span><span>SQL</span><span>HTML / CSS / JS</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-inventory"><div class="visual-label">INVENTORY / 02</div><div class="inventory-bars"><i style="height:42%"></i><i style="height:75%"></i><i style="height:58%"></i><i style="height:92%"></i><i style="height:66%"></i><i style="height:84%"></i></div><div class="inventory-caption">STOCK OVERVIEW <b>↗</b></div></div>
+          <div class="project-content"><div class="project-meta"><span>SEP 2026 — OCT 2026</span><span>~18 DAYS</span></div><h3>Mini-ERP Store Inventory & GRN Management</h3><p>Modeled store inward and department-wise material issuance workflows with relational SQL and automatic stock updates.</p><ul><li>GRN against PO with damage / rejection handling</li><li>SRN issuance and stock updates</li><li>Physical vs system discrepancy and stock alerts</li></ul><div class="project-tags"><span>Python / Java</span><span>Relational SQL</span><span>Web UI</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-mis"><div class="visual-label">ANALYTICS / 03</div><div class="sheet"><div class="sheet-head">STORE MIS REPORT</div><div class="sheet-row"><span>Shortage</span><b>Flagged</b></div><div class="sheet-row"><span>Excess</span><b>Reviewed</b></div><div class="sheet-row"><span>Non-moving</span><b>90 days</b></div><div class="sheet-foot">EXPORT READY&nbsp; ✓</div></div></div>
+          <div class="project-content"><div class="project-meta"><span>JUL 2026 — AUG 2026</span><span>~21 DAYS</span></div><h3>Automated Store MIS & Stock Discrepancy Analyzer</h3><p>Compared physical and system stock files to flag shortages, excess stock and slow / non-moving materials.</p><ul><li>30 / 60 / 90-day aging detection</li><li>Formatted Excel and HTML summaries</li><li>Shortage tracking and pending NRGP review</li></ul><div class="project-tags"><span>Python</span><span>pandas</span><span>openpyxl</span><span>SQLite</span></div></div>
+        </article>
+      </div>
+      <p class="note-line">Project descriptions are based on the résumé. Source code and live demos can be added when public repository links are available.</p>
+    </section>
+
+    <section class="section section-soft" id="experience">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">04 / WHERE I'VE CONTRIBUTED</p><h2>Experience & <span class="accent">learning.</span></h2></div>
+        <div class="timeline">
+          <article class="timeline-item current"><div class="timeline-date">MAY 2026 — PRESENT</div><div class="timeline-body"><h3>Graduate Engineer Trainee</h3><h4>Carlsberg India Ltd · Engineering Stores, Logistics & ERP Operations</h4><p>Verify incoming materials and handle MRN, GRN, SRN and inter-plant Transfer Orders in Microsoft Navision. Coordinate PO amendments, statutory gate passes and E-Way Bills, dispatch documentation, vendor follow-ups and daily MIS.</p><div class="timeline-tags"><span>Navision ERP</span><span>Logistics</span><span>Store MIS</span></div></div></article>
+          <article class="timeline-item"><div class="timeline-date">JAN 2026 — APR 2026</div><div class="timeline-body"><h3>Self-Directed Skill Upgradation & Study</h3><h4>Laravel Framework & Prexo Location-Encrypted Dispatch Study</h4><p>Studied Laravel fundamentals, routing and MVC structure; modeled a study workflow for location-contextual, encrypted Prexo dispatch details.</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">JAN 2024 — DEC 2025</div><div class="timeline-body"><h3>Digital Services & Technical Skill Upgrading</h3><h4>CMANTRA Cyber Cafe and CSE Centre · Dharuhera</h4><p>Handled citizen and portal services, PF / KYC support, online applications, bookings, utility payments and document services while upgrading Python, SQLite, HTML/CSS and Git skills.</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">OCT 2023 — DEC 2023</div><div class="timeline-body"><h3>Transcriber</h3><h4>Josh Talks · Remote / India</h4><p>Transcribed audio and speech recordings with attention to clarity, spelling, formatting and turnaround timelines.</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">SEP 2023 — OCT 2023</div><div class="timeline-body"><h3>Java Intern</h3><h4>Octanet · Remote / India</h4><p>Completed hands-on Java programming tasks, core logic implementation, debugging and version-control practice.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading"><p class="eyebrow">05 / ACADEMIC BACKGROUND</p><h2>Education & <span class="accent">highlights.</span></h2></div>
+      <div class="education-grid">
+        <article class="education-card"><span class="edu-year">2019 — 2023</span><h3>B.Tech · Computer Science Engineering</h3><p>Indira Gandhi University, Meerpur</p><strong>75%</strong></article>
+        <article class="education-card"><span class="edu-year">2019</span><h3>Class XII · Non-Medical</h3><p>Vivekanand Sr. Sec. School</p><strong>78% <small>· JEE Main: 93 percentile</small></strong></article>
+        <article class="education-card"><span class="edu-year">2016</span><h3>Class X</h3><p>Vivekanand Sr. Sec. School</p><strong>10 CGPA</strong></article>
+      </div>
+      <div class="highlight-strip"><div><span class="highlight-icon">✳</span><h3>Shop-floor to code bridge</h3><p>Turning store / ERP bottlenecks into practical Python and SQL tools.</p></div><div><span class="highlight-icon">◎</span><h3>Accuracy & compliance</h3><p>Experience with portal filings, statutory gate passes and structured workflows.</p></div></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner"><p class="eyebrow">06 / GET IN TOUCH</p><h2>Have a problem<br>worth <span class="accent">solving?</span></h2><p>Let's connect and explore how I can contribute to your team or next project.</p><a class="btn btn-primary contact-btn" href="mailto:suraj.gaur.hq@gmail.com?subject=Hello%20Suraj">Email Suraj <span>↗</span></a><div class="contact-details"><a href="mailto:suraj.gaur.hq@gmail.com">suraj.gaur.hq@gmail.com</a><a href="tel:+917082747821">+91 70827 47821</a><span>Dharuhera, Rewari, Haryana 123106, India</span></div></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">SG</span><span>Suraj Gaur<span class="brand-dot">.</span></span></a><span>Designed & built to showcase practical work.</span><a href="#home">Back to top ↑</a><span>© <span id="year"></span> Suraj Kumar Gaur</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
